@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>学生首页</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+</head>
+<body class="bg-gradient-to-br from-blue-50 to-indigo-50 min-h-screen pb-20">
+    <!-- 顶部导航栏 -->
+    <header class="bg-white/80 backdrop-blur-sm shadow-sm sticky top-0 z-10">
+        <div class="flex items-center justify-between px-4 py-3">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 bg-gradient-to-br from-indigo-500 to-purple-600 rounded-full flex items-center justify-center">
+                    <i class="fa fa-user text-white text-lg"></i>
+                </div>
+                <div>
+                    <h1 class="font-semibold text-gray-800">编程乐园</h1>
+                    <p class="text-xs text-gray-500">学生 · 小明</p>
+                </div>
+            </div>
+            <div class="relative">
+                <i class="fa fa-bell text-gray-600 text-xl"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- 个人信息卡片 -->
+    <div class="p-4">
+        <div class="bg-gradient-to-br from-indigo-500 to-purple-600 rounded-2xl p-4 text-white mb-4">
+            <div class="flex items-center gap-4">
+                <div class="w-20 h-20 bg-white/20 rounded-full flex items-center justify-center">
+                    <i class="fa fa-user text-white text-3xl"></i>
+                </div>
+                <div class="flex-1">
+                    <h2 class="text-xl font-bold">小明同学</h2>
+                    <p class="text-indigo-100 text-sm">Python基础班 · 小学五年级</p>
+                </div>
+            </div>
+            <div class="grid grid-cols-3 gap-4 mt-4 pt-4 border-t border-white/20">
+                <div class="text-center">
+                    <p class="text-2xl font-bold">12</p>
+                    <p class="text-indigo-100 text-xs">剩余课时</p>
+                </div>
+                <div class="text-center">
+                    <p class="text-2xl font-bold">280</p>
+                    <p class="text-indigo-100 text-xs">当前积分</p>
+                </div>
+                <div class="text-center">
+                    <p class="text-2xl font-bold">A+</p>
+                    <p class="text-indigo-100 text-xs">近期评级</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 快捷入口 -->
+        <div class="grid grid-cols-4 gap-3 mb-4">
+            <button class="bg-white rounded-xl p-3 flex flex-col items-center gap-2 shadow-sm hover:shadow-md transition-all">
+                <div class="w-12 h-12 bg-blue-100 rounded-xl flex items-center justify-center">
+                    <i class="fa fa-book text-blue-600 text-xl"></i>
+                </div>
+                <span class="text-xs text-gray-700">我的课程</span>
+            </button>
+            <button class="bg-white rounded-xl p-3 flex flex-col items-center gap-2 shadow-sm hover:shadow-md transition-all">
+                <div class="w-12 h-12 bg-green-100 rounded-xl flex items-center justify-center">
+                    <i class="fa fa-trophy text-green-600 text-xl"></i>
+                </div>
+                <span class="text-xs text-gray-700">我的积分</span>
+            </button>
+            <button class="bg-white rounded-xl p-3 flex flex-col items-center gap-2 shadow-sm hover:shadow-md transition-all">
+                <div class="w-12 h-12 bg-orange-100 rounded-xl flex items-center justify-center">
+                    <i class="fa fa-shopping-bag text-orange-600 text-xl"></i>
+                </div>
+                <span class="text-xs text-gray-700">积分商城</span>
+            </button>
+            <button class="bg-white rounded-xl p-3 flex flex-col items-center gap-2 shadow-sm hover:shadow-md transition-all">
+                <div class="w-12 h-12 bg-purple-100 rounded-xl flex items-center justify-center">
+                    <i class="fa fa-file-text text-purple-600 text-xl"></i>
+                </div>
+                <span class="text-xs text-gray-700">作业中心</span>
+            </button>
+        </div>
+
+        <!-- 近期课程 -->
+        <div class="bg-white rounded-2xl p-4 mb-4 shadow-sm">
+            <div class="flex items-center justify-between mb-3">
+                <h3 class="font-semibold text-gray-800">近期课程</h3>
+                <a href="#" class="text-blue-600 text-sm">查看全部</a>
+            </div>
+            <div class="space-y-3">
+                <div class="flex items-center gap-3 p-3 bg-blue-50 rounded-xl">
+                    <div class="w-12 h-12 bg-blue-100 rounded-xl flex items-center justify-center">
+                        <i class="fa fa-code text-blue-600"></i>
+                    </div>
+                    <div class="flex-1">
+                        <p class="font-medium text-gray-800">Python基础班</p>
+                        <p class="text-xs text-gray-500">明天 14:00-15:30 · 教室A1</p>
+                    </div>
+                    <span class="px-2 py-1 bg-blue-100 text-blue-600 text-xs rounded-full">张老师</span>
+                </div>
+                <div class="flex items-center gap-3 p-3 bg-purple-50 rounded-xl">
+                    <div class="w-12 h-12 bg-purple-100 rounded-xl flex items-center justify-center">
+                        <i class="fa fa-gamepad text-purple-600"></i>
+                    </div>
+                    <div class="flex-1">
+                        <p class="font-medium text-gray-800">Scratch创意编程</p>
+                        <p class="text-xs text-gray-500">周六 10:00-11:30 · 教室B2</p>
+                    </div>
+                    <span class="px-2 py-1 bg-purple-100 text-purple-600 text-xs rounded-full">李老师</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- 积分动态 -->
+        <div class="bg-white rounded-2xl p-4 shadow-sm">
+            <div class="flex items-center justify-between mb-3">
+                <h3 class="font-semibold text-gray-800">积分动态</h3>
+                <a href="#" class="text-blue-600 text-sm">查看详情</a>
+            </div>
+            <div class="space-y-2">
+                <div class="flex items-center justify-between p-2">
+                    <div class="flex items-center gap-2">
+                        <i class="fa fa-gift text-green-500"></i>
+                        <span class="text-sm text-gray-700">完成作业奖励</span>
+                    </div>
+                    <span class="text-green-600 text-sm">+20</span>
+                </div>
+                <div class="flex items-center justify-between p-2">
+                    <div class="flex items-center gap-2">
+                        <i class="fa fa-check-circle text-blue-500"></i>
+                        <span class="text-sm text-gray-700">按时上课奖励</span>
+                    </div>
+                    <span class="text-green-600 text-sm">+10</span>
+                </div>
+                <div class="flex items-center justify-between p-2">
+                    <div class="flex items-center gap-2">
+                        <i class="fa fa-shopping-cart text-orange-500"></i>
+                        <span class="text-sm text-gray-700">兑换编程书籍</span>
+                    </div>
+                    <span class="text-red-600 text-sm">-150</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 底部导航 -->
+    <nav class="fixed bottom-0 left-0 right-0 bg-white border-t border-gray-200 px-4 py-2">
+        <div class="flex justify-around">
+            <button class="flex flex-col items-center gap-1 text-indigo-600">
+                <i class="fa fa-home text-xl"></i>
+                <span class="text-xs">首页</span>
+            </button>
+            <button class="flex flex-col items-center gap-1 text-gray-400">
+                <i class="fa fa-book text-xl"></i>
+                <span class="text-xs">课程</span>
+            </button>
+            <button class="flex flex-col items-center gap-1 text-gray-400">
+                <i class="fa fa-trophy text-xl"></i>
+                <span class="text-xs">积分</span>
+            </button>
+            <button class="flex flex-col items-center gap-1 text-gray-400">
+                <i class="fa fa-user text-xl"></i>
+                <span class="text-xs">我的</span>
+            </button>
+        </div>
+    </nav>
+</body>
+</html>

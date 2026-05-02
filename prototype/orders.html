@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>兑换记录</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+</head>
+<body class="bg-gray-100 min-h-screen pb-20">
+    <!-- 顶部导航栏 -->
+    <header class="bg-white shadow-sm sticky top-0 z-10">
+        <div class="flex items-center justify-between px-4 py-3">
+            <button class="flex items-center gap-2 text-gray-600">
+                <i class="fa fa-arrow-left"></i>
+                <span>返回</span>
+            </button>
+            <h1 class="font-semibold text-gray-800">兑换记录</h1>
+            <div></div>
+        </div>
+    </header>
+
+    <!-- 兑换记录列表 -->
+    <div class="p-4">
+        <div class="space-y-3">
+            <div class="bg-white rounded-xl p-4 shadow-sm">
+                <div class="flex items-start gap-3">
+                    <div class="w-16 h-16 bg-blue-100 rounded-xl flex items-center justify-center">
+                        <i class="fa fa-book text-blue-600 text-2xl"></i>
+                    </div>
+                    <div class="flex-1">
+                        <div class="flex items-center justify-between">
+                            <p class="font-medium text-gray-800">Python编程入门</p>
+                            <span class="text-xs text-gray-400">2024-06-10</span>
+                        </div>
+                        <div class="flex items-center justify-between mt-1">
+                            <div class="flex items-center gap-1">
+                                <i class="fa fa-trophy text-amber-500"></i>
+                                <span class="text-amber-600">150积分</span>
+                            </div>
+                            <span class="px-2 py-0.5 bg-green-100 text-green-600 text-xs rounded-full">已领取</span>
+                        </div>
+                        <p class="text-xs text-gray-400 mt-2">已在前台领取实物奖品</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl p-4 shadow-sm">
+                <div class="flex items-start gap-3">
+                    <div class="w-16 h-16 bg-orange-100 rounded-xl flex items-center justify-center">
+                        <i class="fa fa-pencil text-orange-600 text-2xl"></i>
+                    </div>
+                    <div class="flex-1">
+                        <div class="flex items-center justify-between">
+                            <p class="font-medium text-gray-800">编程主题文具套装</p>
+                            <span class="text-xs text-gray-400">2024-05-28</span>
+                        </div>
+                        <div class="flex items-center justify-between mt-1">
+                            <div class="flex items-center gap-1">
+                                <i class="fa fa-trophy text-amber-500"></i>
+                                <span class="text-amber-600">80积分</span>
+                            </div>
+                            <span class="px-2 py-0.5 bg-green-100 text-green-600 text-xs rounded-full">已领取</span>
+                        </div>
+                        <p class="text-xs text-gray-400 mt-2">已在前台领取实物奖品</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl p-4 shadow-sm">
+                <div class="flex items-start gap-3">
+                    <div class="w-16 h-16 bg-indigo-100 rounded-xl flex items-center justify-center">
+                        <i class="fa fa-usb text-indigo-600 text-2xl"></i>
+                    </div>
+                    <div class="flex-1">
+                        <div class="flex items-center justify-between">
+                            <p class="font-medium text-gray-800">USB学习U盘</p>
+                            <span class="text-xs text-gray-400">2024-05-15</span>
+                        </div>
+                        <div class="flex items-center justify-between mt-1">
+                            <div class="flex items-center gap-1">
+                                <i class="fa fa-trophy text-amber-500"></i>
+                                <span class="text-amber-600">100积分</span>
+                            </div>
+                            <span class="px-2 py-0.5 bg-gray-100 text-gray-600 text-xs rounded-full">待领取</span>
+                        </div>
+                        <p class="text-xs text-gray-400 mt-2">请前往前台领取奖品</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 空状态 -->
+        <div class="text-center py-12">
+            <div class="w-20 h-20 bg-gray-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                <i class="fa fa-inbox text-gray-400 text-3xl"></i>
+            </div>
+            <p class="text-gray-500">暂无更多兑换记录</p>
+        </div>
+    </div>
+</body>
+</html>

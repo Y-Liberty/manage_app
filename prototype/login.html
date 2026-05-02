@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>登录页</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+</head>
+<body class="bg-gradient-to-br from-blue-500 via-blue-600 to-blue-700 min-h-screen flex flex-col items-center justify-center p-6">
+    <!-- Logo区域 -->
+    <div class="text-center mb-8">
+        <div class="w-20 h-20 bg-white rounded-full flex items-center justify-center mb-4 shadow-lg">
+            <i class="fa fa-code text-blue-600 text-4xl"></i>
+        </div>
+        <h1 class="text-2xl font-bold text-white">编程乐园</h1>
+        <p class="text-blue-100 mt-2">让编程成为孩子的超能力</p>
+    </div>
+
+    <!-- 登录表单 -->
+    <div class="w-full max-w-sm bg-white rounded-2xl shadow-2xl p-6">
+        <h2 class="text-xl font-semibold text-gray-800 text-center mb-6">欢迎回来</h2>
+        
+        <form>
+            <!-- 用户名输入 -->
+            <div class="mb-4">
+                <label class="block text-gray-700 text-sm font-medium mb-2">用户名</label>
+                <div class="relative">
+                    <i class="fa fa-user absolute left-3 top-1/2 -translate-y-1/2 text-gray-400"></i>
+                    <input type="text" placeholder="请输入用户名" 
+                        class="w-full pl-10 pr-4 py-3 border border-gray-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all">
+                </div>
+            </div>
+
+            <!-- 密码输入 -->
+            <div class="mb-6">
+                <label class="block text-gray-700 text-sm font-medium mb-2">密码</label>
+                <div class="relative">
+                    <i class="fa fa-lock absolute left-3 top-1/2 -translate-y-1/2 text-gray-400"></i>
+                    <input type="password" placeholder="请输入密码" 
+                        class="w-full pl-10 pr-10 py-3 border border-gray-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all">
+                    <i class="fa fa-eye absolute right-3 top-1/2 -translate-y-1/2 text-gray-400 cursor-pointer"></i>
+                </div>
+            </div>
+
+            <!-- 记住密码 & 忘记密码 -->
+            <div class="flex items-center justify-between mb-6">
+                <label class="flex items-center gap-2">
+                    <input type="checkbox" class="w-4 h-4 text-blue-600 rounded">
+                    <span class="text-sm text-gray-600">记住密码</span>
+                </label>
+                <a href="#" class="text-sm text-blue-600 hover:text-blue-700">忘记密码？</a>
+            </div>
+
+            <!-- 登录按钮 -->
+            <button type="submit" 
+                class="w-full py-3 bg-gradient-to-r from-blue-500 to-blue-600 text-white font-semibold rounded-xl hover:from-blue-600 hover:to-blue-700 transition-all shadow-lg hover:shadow-xl">
+                登录
+            </button>
+        </form>
+
+        <!-- 分隔线 -->
+        <div class="flex items-center my-6">
+            <div class="flex-1 h-px bg-gray-200"></div>
+            <span class="px-4 text-gray-400 text-sm">或</span>
+            <div class="flex-1 h-px bg-gray-200"></div>
+        </div>
+
+        <!-- 其他登录方式 -->
+        <div class="flex gap-4">
+            <button class="flex-1 py-2.5 border border-gray-300 rounded-xl flex items-center justify-center gap-2 hover:bg-gray-50 transition-all">
+                <i class="fa fa-weixin text-green-600"></i>
+                <span class="text-gray-700">微信登录</span>
+            </button>
+            <button class="flex-1 py-2.5 border border-gray-300 rounded-xl flex items-center justify-center gap-2 hover:bg-gray-50 transition-all">
+                <i class="fa fa-phone text-blue-600"></i>
+                <span class="text-gray-700">手机登录</span>
+            </button>
+        </div>
+    </div>
+
+    <!-- 底部版权 -->
+    <p class="text-blue-100 text-sm mt-8">© 2024 编程乐园 All Rights Reserved</p>
+</body>
+</html>

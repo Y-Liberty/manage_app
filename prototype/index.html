@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>少儿编程机构管理系统 - 原型展示</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <style>
+        .phone-frame {
+            width: 393px;
+            height: 852px;
+            border-radius: 56px;
+            background: #1a1a1a;
+            padding: 20px;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+            position: relative;
+            overflow: hidden;
+        }
+        .phone-screen {
+            width: 100%;
+            height: 100%;
+            border-radius: 40px;
+            overflow: hidden;
+            background: #f5f5f5;
+        }
+        .status-bar {
+            height: 44px;
+            background: linear-gradient(135deg, #1976D2 0%, #42A5F5 100%);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 20px;
+            color: white;
+            font-size: 14px;
+        }
+        .nav-tabs {
+            display: flex;
+            gap: 8px;
+            flex-wrap: wrap;
+            margin-bottom: 20px;
+        }
+        .nav-tabs button {
+            padding: 8px 16px;
+            background: #e0e0e0;
+            border: none;
+            border-radius: 20px;
+            cursor: pointer;
+            font-size: 14px;
+            transition: all 0.3s;
+        }
+        .nav-tabs button.active {
+            background: #1976D2;
+            color: white;
+        }
+        .nav-tabs button:hover {
+            background: #bdbdbd;
+        }
+        .nav-tabs button.active:hover {
+            background: #1565C0;
+        }
+        iframe {
+            border: none;
+            width: 100%;
+            height: calc(100% - 44px);
+        }
+    </style>
+</head>
+<body class="bg-gray-100 p-8">
+    <div class="max-w-6xl mx-auto">
+        <h1 class="text-2xl font-bold text-center mb-8 text-gray-800">少儿编程机构管理系统 - 高保真原型</h1>
+        
+        <!-- 导航标签 -->
+        <div class="nav-tabs">
+            <button onclick="showPage('login.html')" class="active">登录页</button>
+            <button onclick="showPage('dashboard-admin.html')">管理员首页</button>
+            <button onclick="showPage('dashboard-teacher.html')">教师首页</button>
+            <button onclick="showPage('dashboard-student.html')">学生首页</button>
+            <button onclick="showPage('dashboard-parent.html')">家长首页</button>
+            <button onclick="showPage('dashboard-finance.html')">财务首页</button>
+            <button onclick="showPage('accounts.html')">账号管理</button>
+            <button onclick="showPage('teachers.html')">教师管理</button>
+            <button onclick="showPage('students.html')">学生管理</button>
+            <button onclick="showPage('courses.html')">课程管理</button>
+            <button onclick="showPage('finance.html')">财务管理</button>
+            <button onclick="showPage('mall.html')">积分商城</button>
+            <button onclick="showPage('profile.html')">个人中心</button>
+            <button onclick="showPage('messages.html')">消息中心</button>
+            <button onclick="showPage('attendance.html')">课程签到</button>
+            <button onclick="showPage('homework.html')">作业管理</button>
+            <button onclick="showPage('points.html')">积分查询</button>
+            <button onclick="showPage('orders.html')">兑换记录</button>
+            <button onclick="showPage('payment.html')">在线缴费</button>
+        </div>
+
+        <!-- 手机框架 -->
+        <div class="flex justify-center">
+            <div class="phone-frame">
+                <div class="phone-screen">
+                    <div class="status-bar">
+                        <span class="font-medium">9:41</span>
+                        <span class="flex items-center gap-1">
+                            <i class="fa fa-signal"></i>
+                            <i class="fa fa-wifi"></i>
+                            <i class="fa fa-battery-full"></i>
+                        </span>
+                    </div>
+                    <iframe id="content-frame" src="login.html"></iframe>
+                </div>
+            </div>
+        </div>
+
+        <!-- 页面信息 -->
+        <div class="text-center mt-6 text-gray-500 text-sm">
+            模拟设备：小米15 Pro (393 x 852) | 点击上方标签切换页面
+        </div>
+    </div>
+
+    <script>
+        function showPage(page) {
+            document.getElementById('content-frame').src = page;
+            // 更新激活状态
+            document.querySelectorAll('.nav-tabs button').forEach(btn => btn.classList.remove('active'));
+            event.target.classList.add('active');
+        }
+    </script>
+</body>
+</html>

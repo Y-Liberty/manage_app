@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>在线缴费</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+</head>
+<body class="bg-gray-100 min-h-screen pb-20">
+    <!-- 顶部导航栏 -->
+    <header class="bg-white shadow-sm sticky top-0 z-10">
+        <div class="flex items-center justify-between px-4 py-3">
+            <button class="flex items-center gap-2 text-gray-600">
+                <i class="fa fa-arrow-left"></i>
+                <span>返回</span>
+            </button>
+            <h1 class="font-semibold text-gray-800">在线缴费</h1>
+            <div></div>
+        </div>
+    </header>
+
+    <!-- 缴费内容 -->
+    <div class="p-4">
+        <!-- 学生信息 -->
+        <div class="bg-white rounded-xl p-4 shadow-sm mb-4">
+            <div class="flex items-center gap-3">
+                <div class="w-14 h-14 bg-amber-100 rounded-xl flex items-center justify-center">
+                    <i class="fa fa-user-circle text-amber-600 text-2xl"></i>
+                </div>
+                <div>
+                    <p class="font-medium text-gray-800">小明同学</p>
+                    <p class="text-xs text-gray-500">Python基础班 · 小学五年级</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 剩余课时提醒 -->
+        <div class="bg-gradient-to-r from-amber-100 to-orange-100 rounded-xl p-4 mb-4">
+            <div class="flex items-center gap-3">
+                <div class="w-12 h-12 bg-amber-200 rounded-xl flex items-center justify-center">
+                    <i class="fa fa-clock text-amber-600"></i>
+                </div>
+                <div class="flex-1">
+                    <p class="font-medium text-amber-800">课时不足提醒</p>
+                    <p class="text-sm text-amber-700">当前剩余课时：12节，建议及时续费</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 选择课程套餐 -->
+        <div class="bg-white rounded-xl shadow-sm mb-4">
+            <div class="p-4 border-b border-gray-100">
+                <span class="font-medium text-gray-800">选择课程套餐</span>
+            </div>
+            <div class="p-4 space-y-3">
+                <div class="flex items-center gap-3 p-3 bg-blue-50 rounded-xl border-2 border-blue-500">
+                    <div class="w-6 h-6 bg-blue-500 rounded-full flex items-center justify-center">
+                        <i class="fa fa-check text-white text-xs"></i>
+                    </div>
+                    <div class="flex-1">
+                        <p class="font-medium text-gray-800">Python基础班 · 24课时</p>
+                        <p class="text-xs text-gray-500">有效期6个月</p>
+                    </div>
+                    <span class="text-blue-600 font-bold">¥4,800</span>
+                </div>
+                <div class="flex items-center gap-3 p-3 bg-gray-50 rounded-xl border-2 border-transparent">
+                    <div class="w-6 h-6 bg-gray-200 rounded-full"></div>
+                    <div class="flex-1">
+                        <p class="font-medium text-gray-800">Python基础班 · 48课时</p>
+                        <p class="text-xs text-gray-500">有效期12个月</p>
+                    </div>
+                    <span class="text-gray-600 font-bold">¥8,640</span>
+                </div>
+                <div class="flex items-center gap-3 p-3 bg-gray-50 rounded-xl border-2 border-transparent">
+                    <div class="w-6 h-6 bg-gray-200 rounded-full"></div>
+                    <div class="flex-1">
+                        <p class="font-medium text-gray-800">年卡套餐 · 96课时</p>
+                        <p class="text-xs text-gray-500">有效期12个月</p>
+                    </div>
+                    <span class="text-gray-600 font-bold">¥16,320</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- 缴费方式 -->
+        <div class="bg-white rounded-xl shadow-sm mb-4">
+            <div class="p-4 border-b border-gray-100">
+                <span class="font-medium text-gray-800">缴费方式</span>
+            </div>
+            <div class="p-4 space-y-3">
+                <div class="flex items-center gap-3 p-3 bg-gray-50 rounded-xl">
+                    <div class="w-10 h-10 bg-green-100 rounded-xl flex items-center justify-center">
+                        <i class="fa fa-weixin text-green-600"></i>
+                    </div>
+                    <div class="flex-1">
+                        <p class="font-medium text-gray-800">微信支付</p>
+                    </div>
+                    <div class="w-5 h-5 bg-green-500 rounded-full flex items-center justify-center">
+                        <i class="fa fa-check text-white text-xs"></i>
+                    </div>
+                </div>
+                <div class="flex items-center gap-3 p-3 bg-gray-50 rounded-xl">
+                    <div class="w-10 h-10 bg-blue-100 rounded-xl flex items-center justify-center">
+                        <i class="fa fa-credit-card text-blue-600"></i>
+                    </div>
+                    <div class="flex-1">
+                        <p class="font-medium text-gray-800">银行卡支付</p>
+                    </div>
+                    <div class="w-5 h-5 bg-gray-200 rounded-full"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 订单信息 -->
+        <div class="bg-white rounded-xl p-4 shadow-sm mb-4">
+            <div class="flex items-center justify-between mb-2">
+                <span class="text-gray-500">课程费用</span>
+                <span class="text-gray-800">¥4,800</span>
+            </div>
+            <div class="flex items-center justify-between mb-2">
+                <span class="text-gray-500">优惠金额</span>
+                <span class="text-green-600">-¥300</span>
+            </div>
+            <div class="flex items-center justify-between pt-2 border-t border-gray-100">
+                <span class="font-medium text-gray-800">应付金额</span>
+                <span class="text-xl font-bold text-amber-600">¥4,500</span>
+            </div>
+        </div>
+
+        <!-- 支付按钮 -->
+        <button class="w-full py-4 bg-gradient-to-r from-amber-500 to-orange-500 text-white text-lg font-semibold rounded-xl hover:from-amber-600 hover:to-orange-600 transition-all shadow-lg">
+            立即支付 ¥4,500
+        </button>
+    </div>
+</body>
+</html>
