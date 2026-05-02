@@ -14,6 +14,9 @@ class AppConstants {
   static const String accessTokenKey = 'access_token';
   static const String refreshTokenKey = 'refresh_token';
   static const String userKey = 'user';
+  static const String rememberMeKey = 'remember_me';
+  static const String savedUsernameKey = 'saved_username';
+  static const String savedPasswordKey = 'saved_password';
   
   // App Colors
   static const int primaryColor = 0xFF1976D2;

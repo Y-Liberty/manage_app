@@ -13,6 +13,12 @@ class HomeScreen extends StatelessWidget {
         title: const Text('少儿编程管理系统'),
         backgroundColor: const Color(AppConstants.primaryColor),
         actions: [
+          IconButton(
+            icon: const Icon(Icons.person),
+            onPressed: () {
+              Navigator.of(context).pushNamed('/profile');
+            },
+          ),
           Consumer<AuthProvider>(
             builder: (context, authProvider, child) {
               return IconButton(
@@ -278,7 +284,7 @@ class HomeScreen extends StatelessWidget {
             Container(
               padding: const EdgeInsets.all(12),
               decoration: BoxDecoration(
-                color: color.withOpacity(0.1),
+                color: color.withValues(alpha: 0.1),
                 borderRadius: BorderRadius.circular(10),
               ),
               child: Icon(

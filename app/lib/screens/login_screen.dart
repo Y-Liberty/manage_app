@@ -15,6 +15,27 @@ class _LoginScreenState extends State<LoginScreen> {
   final _usernameController = TextEditingController();
   final _passwordController = TextEditingController();
   bool _obscurePassword = true;
+  bool _rememberMe = false;
+
+  @override
+  void initState() {
+    super.initState();
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      _loadSavedCredentials();
+    });
+  }
+
+  Future<void> _loadSavedCredentials() async {
+    final authProvider = Provider.of<AuthProvider>(context, listen: false);
+    await authProvider.loadSavedCredentials();
+    if (authProvider.rememberMe && mounted) {
+      setState(() {
+        _rememberMe = true;
+        _usernameController.text = authProvider.savedUsername;
+        _passwordController.text = authProvider.savedPassword;
+      });
+    }
+  }
 
   @override
   void dispose() {
@@ -29,12 +50,39 @@ class _LoginScreenState extends State<LoginScreen> {
       await authProvider.login(
         _usernameController.text.trim(),
         _passwordController.text.trim(),
+        remember: _rememberMe,
       );
-      
+
       if (authProvider.isAuthenticated && mounted) {
         Navigator.of(context).pushReplacementNamed('/home');
       }
     }
+  }
+
+  void _showForgotPasswordDialog() {
+    showDialog(
+      context: context,
+      builder: (BuildContext context) {
+        return AlertDialog(
+          title: const Row(
+            children: [
+              Icon(Icons.info_outline, color: Color(AppConstants.primaryColor)),
+              SizedBox(width: 8),
+              Text('忘记密码'),
+            ],
+          ),
+          content: const Text('请联系管理员重置密码'),
+          actions: [
+            TextButton(
+              onPressed: () {
+                Navigator.of(context).pop();
+              },
+              child: const Text('确定'),
+            ),
+          ],
+        );
+      },
+    );
   }
 
   @override
@@ -229,7 +277,51 @@ class _LoginScreenState extends State<LoginScreen> {
                       ),
                       
                       const SizedBox(height: 16),
-                      
+
+                      // Remember Me & Forgot Password
+                      Row(
+                        mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                        children: [
+                          Row(
+                            children: [
+                              SizedBox(
+                                width: 24,
+                                height: 24,
+                                child: Checkbox(
+                                  value: _rememberMe,
+                                  onChanged: (value) {
+                                    setState(() {
+                                      _rememberMe = value ?? false;
+                                    });
+                                  },
+                                  activeColor: const Color(AppConstants.primaryColor),
+                                ),
+                              ),
+                              const SizedBox(width: 8),
+                              const Text(
+                                '记住密码',
+                                style: TextStyle(
+                                  color: Colors.grey,
+                                  fontSize: 14,
+                                ),
+                              ),
+                            ],
+                          ),
+                          TextButton(
+                            onPressed: _showForgotPasswordDialog,
+                            child: const Text(
+                              '忘记密码？',
+                              style: TextStyle(
+                                color: Color(AppConstants.primaryColor),
+                                fontSize: 14,
+                              ),
+                            ),
+                          ),
+                        ],
+                      ),
+
+                      const SizedBox(height: 8),
+
                       // Demo Credentials Info
                       Text(
                         '演示账号: admin / admin123',
